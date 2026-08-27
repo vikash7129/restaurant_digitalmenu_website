@@ -1,0 +1,6 @@
+{
+  "name": "The Spice Courtyard - Digital Restaurant & Hotel Menu",
+  "description": "A premium, interactive digital restaurant and hotel room service menu web app with table ordering, smart recommendations, order tracking, waiter calls, offers, and admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
